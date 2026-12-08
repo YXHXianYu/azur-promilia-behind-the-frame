@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" width="1120" height="460">
+
+<style>
+  text { font-family: "PingFang SC","Microsoft YaHei","Segoe UI",sans-serif; fill: #202526; }
+  .mono { font-family: "Cascadia Code",Consolas,monospace; }
+  .title { font-size: 18px; font-weight: 700; fill: #202526; }
+  .sub { font-size: 11px; fill: #626e62; }
+  .hdr { font-size: 11px; font-weight: 700; fill: #53604f; letter-spacing: 0.8px; }
+  .box-t { font-size: 12px; font-weight: 700; fill: #202526; }
+  .box-s { font-size: 10px; fill: #59645c; }
+  .badge { font-size: 9.5px; font-weight: 700; fill: #7c5c12; }
+  .arrow { stroke: #7b8a82; stroke-width: 1.5; fill: none; }
+  .arrow-res { stroke: #b39443; stroke-width: 1.5; stroke-dasharray: 5 3; fill: none; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8z" fill="#7b8a82"/>
+  </marker>
+  <marker id="arr-res" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8z" fill="#b39443"/>
+  </marker>
+</defs>
+
+<rect width="1120" height="460" fill="#f7f7f3"/>
+<text x="28" y="34" class="title">延迟光照核心架构：六向 PRT GI 立体体积与三级镜面反射回退链</text>
+<text x="28" y="54" class="sub mono">场景不透明几何（St=32）与树木叶片（St=64）共享六向 GI 与三级反射，耗时仅 0.133 ms</text>
+<rect x="28" y="76" width="520" height="356" rx="5" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="44" y="100" class="hdr">A. 间接漫反射：Valve 六向 Ambient Cube 3D 体积（prtVolume_192 × 6）</text>
+<rect x="44" y="116" width="230" height="74" rx="4" fill="#fdf9ec" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="54" y="136" class="box-t">6 × 192³ 3D 体积纹理</text>
+<text x="54" y="152" class="box-s mono">R11G11B10_FLOAT · 6 方向</text>
+<text x="54" y="167" class="box-s">+X / -X / +Y / -Y / +Z / -Z</text>
+<rect x="300" y="116" width="230" height="74" rx="4" fill="#eef5f0" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="310" y="136" class="box-t">手动 8 角点三线性插值</text>
+<text x="310" y="152" class="box-s mono">6 × 8 = 48 次 3D 体素读取</text>
+<text x="310" y="167" class="box-s">规避硬件过滤边界，按轴向缓存</text>
+<path d="M274 153 H298" class="arrow" marker-end="url(#arr)"/>
+<rect x="44" y="212" width="486" height="68" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="54" y="232" class="box-t">法线平方加权合成：E_GI = N_x²·V±x + N_y²·V±y + N_z²·V±z</text>
+<text x="54" y="248" class="box-s mono">按法线分量正负号选出三个正交面，再叠加天空半球比例</text>
+<text x="54" y="263" class="box-s">乘以 128×64 天空漫反射辐照度图与全分辨率 GTAO 遮蔽</text>
+<path d="M415 190 V210" class="arrow" marker-end="url(#arr)"/>
+<rect x="44" y="304" width="486" height="108" rx="4" fill="#fdf4e3" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="54" y="324" class="box-t">直接主光 + 三段式风格化亮度调色（Rec.709 Smoothstep）</text>
+<text x="54" y="340" class="box-s mono">读屏幕遮蔽图.R（CSM+ASM+接触阴影+角色阴影体）× 世界云影贴图</text>
+<text x="54" y="355" class="box-s">输出前按 Y = 0.2127R + 0.7152G + 0.0722B 分暗/中/亮三段乘艺术染色</text>
+<path d="M287 280 V302" class="arrow" marker-end="url(#arr)"/>
+<rect x="572" y="76" width="520" height="356" rx="5" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="588" y="100" class="hdr">B. 间接镜面反射：三级置信度瀑布回退（w &lt; 0.99 逐级补全）</text>
+<rect x="588" y="116" width="488" height="66" rx="4" fill="#eef2f8" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="598" y="136" class="box-t">Tier 1 · SSSR 10 级粗糙度金字塔</text>
+<text x="598" y="152" class="box-s mono">mip = r·(1.7 - 0.7·r)·6.0 · 755×425 → 1×1</text>
+<text x="598" y="167" class="box-s">初始化辐射度 C = rgb × a，置信度 w = a</text>
+<rect x="588" y="200" width="488" height="72" rx="4" fill="#fdf9ec" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="598" y="220" class="box-t">Tier 2 · 2D 世界 XZ 网格分簇盒投影探针</text>
+<text x="598" y="236" class="box-s mono">_ReflProbeCubeArray (128²×48层×8 mip) · 若 w &lt; 0.99</text>
+<text x="598" y="251" class="box-s">遍历当前格内局部探针，AABB 盒投影修正反射向量并按剩余 (1-w) 累积</text>
+<rect x="588" y="290" width="488" height="62" rx="4" fill="#eef5f0" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="598" y="310" class="box-t">Tier 3 · 全局天空反射 Cubemap 兜底</text>
+<text x="598" y="326" class="box-s mono">若仍 w &lt; 0.99 · 采样全局天空反射立方体贴图填满剩余权重</text>
+<rect x="588" y="368" width="488" height="48" rx="4" fill="#fdf4e3" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="598" y="388" class="box-t">Split-Sum 预积分 BRDF 合成</text>
+<text x="598" y="404" class="box-s mono">Specular = Radiance × (F0 · BRDF.x + BRDF.y · saturate(50·F0.g))</text>
+<path d="M832 182 V198" class="arrow" marker-end="url(#arr)"/>
+<path d="M832 272 V288" class="arrow" marker-end="url(#arr)"/>
+<path d="M832 352 V366" class="arrow" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,1 @@
+{"id":"r3062-e3437","resource":"3062","eventId":3437,"name":"TempBuffer 64 755x425","format":"R32_FLOAT","flip":true,"arraySize":1,"planes":[{"mip":0,"layer":0,"w":755,"h":425,"d":1,"format":"R32_FLOAT","slices":[[{"x":0,"y":0,"w":512,"h":425,"url":"data/bb16b5cfe4f09df9a8bdb712e79e8a3e.txb"},{"x":512,"y":0,"w":243,"h":425,"url":"data/9c658d6bb4abad97d37d0ece70b97826.txb"}]]}]}

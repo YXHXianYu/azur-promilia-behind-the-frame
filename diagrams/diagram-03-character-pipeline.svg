@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 440" width="1180" height="440">
+
+<style>
+  text { font-family: "PingFang SC","Microsoft YaHei","Segoe UI",sans-serif; fill: #202526; }
+  .mono { font-family: "Cascadia Code",Consolas,monospace; }
+  .title { font-size: 18px; font-weight: 700; fill: #202526; }
+  .sub { font-size: 11px; fill: #626e62; }
+  .hdr { font-size: 11px; font-weight: 700; fill: #53604f; letter-spacing: 0.8px; }
+  .box-t { font-size: 12px; font-weight: 700; fill: #202526; }
+  .box-s { font-size: 10px; fill: #59645c; }
+  .badge { font-size: 9.5px; font-weight: 700; fill: #7c5c12; }
+  .arrow { stroke: #7b8a82; stroke-width: 1.5; fill: none; }
+  .arrow-res { stroke: #b39443; stroke-width: 1.5; stroke-dasharray: 5 3; fill: none; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8z" fill="#7b8a82"/>
+  </marker>
+  <marker id="arr-res" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8z" fill="#b39443"/>
+  </marker>
+</defs>
+
+<rect width="1180" height="440" fill="#f7f7f3"/>
+<text x="28" y="34" class="title">主角混合前向着色、刘海偏移投影与 Stencil 多 Pass 级联</text>
+<text x="28" y="54" class="sub mono">嵌套在五 MRT G-Buffer 内直接输出风格化 HDR 至 MRT0，同步生成运动矢量；脸部发影走独立 Stencil 偏移投影，地面影子走 2048² 角色图集</text>
+<rect x="28" y="86" width="206" height="74" rx="4" fill="#fdf4e3" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="38" y="106" class="box-t">1. 服饰 / 身体 / 狐尾 + 描边</text>
+<text x="38" y="122" class="box-s mono">St = 1 · 直写 HDR &amp; MV</text>
+<text x="38" y="137" class="box-s">ILM+Matcap+Ramp · 4段距离外扩</text>
+<rect x="258" y="86" width="206" height="74" rx="4" fill="#fcebe8" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="268" y="106" class="box-t">2. 眼部底座 + 头发 + 发描边</text>
+<text x="268" y="122" class="box-s mono">眼 St=1 → 头发 St=5</text>
+<text x="268" y="137" class="box-s">各向异性天使环高光 · 吃主光 CSM</text>
+<rect x="488" y="86" width="206" height="74" rx="4" fill="#fcebe8" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="498" y="106" class="box-t">3. 面部首次 SDF 着色</text>
+<text x="498" y="122" class="box-s mono">St = 3 (0011) · 写深度</text>
+<text x="498" y="137" class="box-s">左右镜像 SDF 阈值场 + 面部 Ramp</text>
+<rect x="718" y="86" width="206" height="74" rx="4" fill="#eef2f8" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="728" y="106" class="box-t">4. 透发眉毛 &amp; 眼眶隔离</text>
+<text x="728" y="122" class="box-s mono">眉 St==5 · 脸罩置位 St=13</text>
+<text x="728" y="137" class="box-s">眉毛透刘海；Bit 3 防眼睛透出额头</text>
+<rect x="948" y="86" width="206" height="74" rx="4" fill="#eef2f8" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="958" y="106" class="box-t">5. 透发眼部三层高光</text>
+<text x="958" y="122" class="box-s mono">St &amp; 13 == 5 · AlphaBlend</text>
+<text x="958" y="137" class="box-s">3组高光随视角轻微旋移/闪烁</text>
+<rect x="948" y="224" width="206" height="74" rx="4" fill="#f4e8f6" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="958" y="244" class="box-t">6. 刘海偏移投影模板 ★</text>
+<text x="958" y="260" class="box-s mono">头发网格 · St&amp;3==3 → 置 2</text>
+<text x="958" y="275" class="box-s">头发沿光向偏移，在额头挖出 St=2</text>
+<rect x="718" y="224" width="206" height="74" rx="4" fill="#fdf4e3" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="728" y="244" class="box-t">7. 面部刘海阴影重绘 ★</text>
+<text x="728" y="260" class="box-s mono">面部网格 · Equal 深度</text>
+<text x="728" y="275" class="box-s">仅命中 St&amp;1≠1(即2)，压暗并收口回1</text>
+<rect x="488" y="224" width="206" height="74" rx="4" fill="#eef5f0" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="498" y="244" class="box-t">8. 地面角色高精阴影体（S08）</text>
+<text x="498" y="260" class="box-s mono">11组 Stencil 盒体投影</text>
+<text x="498" y="275" class="box-s">采样 2048² 角色图集(512²槽)投地面</text>
+<rect x="258" y="224" width="206" height="74" rx="4" fill="#fdf9ec" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="268" y="244" class="box-t">9. 屏幕空间深度边缘光（S12）</text>
+<text x="268" y="260" class="box-s mono">St == 1 · 加法混合</text>
+<text x="268" y="275" class="box-s">深度偏移 + 左右光侧染色 × 底色</text>
+<rect x="28" y="224" width="206" height="74" rx="4" fill="#eef2f8" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="38" y="244" class="box-t">10. 角色半透明纱裙（S12 末）</text>
+<text x="38" y="260" class="box-s mono">AlphaBlend 至 HDR 画布</text>
+<text x="38" y="275" class="box-s">同步补写运动矢量，防止 FSR3 重影</text>
+<path d="M234 123 H256" class="arrow" marker-end="url(#arr)"/>
+<path d="M464 123 H486" class="arrow" marker-end="url(#arr)"/>
+<path d="M694 123 H716" class="arrow" marker-end="url(#arr)"/>
+<path d="M924 123 H946" class="arrow" marker-end="url(#arr)"/>
+<path d="M1051 160 V222" class="arrow" marker-end="url(#arr)"/>
+<path d="M948 261 H926" class="arrow" marker-end="url(#arr)"/>
+<path d="M718 261 H696" class="arrow" marker-end="url(#arr)"/>
+<path d="M488 261 H466" class="arrow" marker-end="url(#arr)"/>
+<path d="M258 261 H236" class="arrow" marker-end="url(#arr)"/>
+<rect x="28" y="336" width="1126" height="76" rx="5" fill="#efefe7" stroke="#d4c694" stroke-width="1.2"/>
+<text x="44" y="360" class="hdr">角色三层阴影分工总览（各司其职，互不干扰）</text>
+<text x="44" y="380" class="box-s">① 身上受大世界建筑/树荫阴影：直接采样 6144×2048 主光级联（CSM）   ② 额头刘海投影：用头发网格偏移挖模板（步骤 6→7），零锯齿、不吃 ShadowMap</text>
+<text x="44" y="398" class="box-s">③ 脚下投射到地面的精致人影：由阶段 3 的独立 2048² 角色阴影图集（主角 512² 槽位）在阶段 8 通过 11 组包围盒精准投射至地面</text>
+</svg>

@@ -1,0 +1,1 @@
+{"id":"r810-e2090","resource":"810","eventId":2090,"name":"TempBuffer 13 128x64","format":"R11G11B10_FLOAT","flip":false,"arraySize":1,"planes":[{"mip":0,"layer":0,"w":128,"h":64,"d":1,"format":"R11G11B10_FLOAT","slices":[[{"x":0,"y":0,"w":128,"h":64,"url":"data/14857562ceb3e957385a43eb158dc3ff.txb"}]]}]}

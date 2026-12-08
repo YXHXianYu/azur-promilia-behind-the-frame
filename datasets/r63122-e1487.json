@@ -1,0 +1,1 @@
+{"id":"r63122-e1487","resource":"63122","eventId":1487,"name":"TempBuffer 295 256x256","format":"R8_SNORM","flip":true,"arraySize":1,"planes":[{"mip":0,"layer":0,"w":256,"h":256,"d":1,"format":"R8_SNORM","slices":[[{"x":0,"y":0,"w":256,"h":256,"url":"data/fd096f805d709d9172f2f87c26ccf2b2.txb"}]]}]}

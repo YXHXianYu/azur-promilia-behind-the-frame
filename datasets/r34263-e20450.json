@@ -1,0 +1,1 @@
+{"id":"r34263-e20450","resource":"34263","eventId":20450,"name":"TempBuffer 225 188x106","format":"R11G11B10_FLOAT","flip":true,"arraySize":1,"planes":[{"mip":0,"layer":0,"w":188,"h":106,"d":1,"format":"R11G11B10_FLOAT","slices":[[{"x":0,"y":0,"w":188,"h":106,"url":"data/7fc13cea80f4ffd3f7cff10286159d3f.txb"}]]}]}

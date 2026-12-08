@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 660" width="1240" height="660">
+
+<style>
+  text { font-family: "PingFang SC","Microsoft YaHei","Segoe UI",sans-serif; fill: #202526; }
+  .mono { font-family: "Cascadia Code",Consolas,monospace; }
+  .title { font-size: 18px; font-weight: 700; fill: #202526; }
+  .sub { font-size: 11px; fill: #626e62; }
+  .hdr { font-size: 11px; font-weight: 700; fill: #53604f; letter-spacing: 0.8px; }
+  .box-t { font-size: 12px; font-weight: 700; fill: #202526; }
+  .box-s { font-size: 10px; fill: #59645c; }
+  .badge { font-size: 9.5px; font-weight: 700; fill: #7c5c12; }
+  .arrow { stroke: #7b8a82; stroke-width: 1.5; fill: none; }
+  .arrow-res { stroke: #b39443; stroke-width: 1.5; stroke-dasharray: 5 3; fill: none; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8z" fill="#7b8a82"/>
+  </marker>
+  <marker id="arr-res" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8z" fill="#b39443"/>
+  </marker>
+</defs>
+
+<rect width="1240" height="660" fill="#f7f7f3"/>
+<text x="28" y="34" class="title">蓝色星原（Azur Promilia）PC D3D11 全帧管线与跨帧资源流向</text>
+<text x="28" y="54" class="sub mono">Unity 2022.3.62f3 · 1510×850 内部渲染 → AMD FSR3 → 2560×1440 输出 · RTX 5080 实测总计 11.88 ms</text>
+<text x="28" y="90" class="hdr mono">01 / PREPARE · 准备与阴影</text>
+<rect x="28" y="104" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="38" y="124" class="box-t">S01 帧首计算与植被交互</text>
+<text x="38" y="140" class="box-s mono">0.43 ms · 81 CS / 3 Draw</text>
+<text x="38" y="155" class="box-s">GPU 蒙皮 · 分簇光栅格 · 草地折弯</text>
+<path d="M140 176 V196" class="arrow" marker-end="url(#arr)"/>
+<rect x="28" y="198" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="38" y="218" class="box-t">S02 GPU 裁剪与地形四叉树</text>
+<text x="38" y="234" class="box-s mono">0.53 ms · 21 CS</text>
+<text x="38" y="249" class="box-s">读上帧 Hi-Z · 动态地形 LOD 图</text>
+<path d="M140 270 V290" class="arrow" marker-end="url(#arr)"/>
+<rect x="28" y="292" width="224" height="72" rx="4" fill="#fdf9ec" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="38" y="312" class="box-t">S03 三轨阴影与天空辐照度</text>
+<text x="38" y="328" class="box-s mono">0.79 ms · 134 Draw</text>
+<text x="38" y="343" class="box-s">2048² 角色 · 静/动 CSM · 360层 ASM</text>
+<path d="M140 364 V384" class="arrow" marker-end="url(#arr)"/>
+<rect x="28" y="386" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="38" y="406" class="box-t">S04 半分辨率地形预处理</text>
+<text x="38" y="422" class="box-s mono">0.10 ms · 2 Draw</text>
+<text x="38" y="437" class="box-s">755×425 3-MRT 地表混合缓存</text>
+<text x="268" y="90" class="hdr mono">02 / GEOMETRY · 几何与角色</text>
+<rect x="268" y="104" width="224" height="72" rx="4" fill="#eef5f0" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="278" y="124" class="box-t">S05 场景 5-MRT G-Buffer</text>
+<text x="278" y="140" class="box-s mono">5.32 ms · 737 Draw</text>
+<text x="278" y="155" class="box-s">1510×850 · 植被 Z-Prepass + Stencil</text>
+<path d="M380 176 V196" class="arrow" marker-end="url(#arr)"/>
+<rect x="268" y="198" width="224" height="72" rx="4" fill="#fdf4e3" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="278" y="218" class="box-t">S06 角色混合前向（G-Buf内）</text>
+<text x="278" y="234" class="box-s mono">0.95 ms · 94 Draw</text>
+<text x="278" y="249" class="box-s">直写 MRT0 · 描边 · SDF 脸 · 刘海投影</text>
+<path d="M380 270 V290" class="arrow" marker-end="url(#arr)"/>
+<rect x="268" y="292" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="278" y="312" class="box-t">S07 深度拷贝·运动·接触阴影</text>
+<text x="278" y="328" class="box-s mono">0.05 ms · 3 Draw / 1 CS</text>
+<text x="278" y="343" class="box-s">只读深度 · 相机 MV · 接触阴影</text>
+<text x="508" y="90" class="hdr mono">03 / SCREEN SPACE · 屏幕空间</text>
+<rect x="508" y="104" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="518" y="124" class="box-t">S08 屏幕阴影与高精阴影体</text>
+<text x="518" y="140" class="box-s mono">0.15 ms · 23 Draw</text>
+<text x="518" y="155" class="box-s">CSM+ASM+CS → 遮蔽图.R + 11阴影体</text>
+<path d="M620 176 V196" class="arrow" marker-end="url(#arr)"/>
+<rect x="508" y="198" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="518" y="218" class="box-t">S09 半分辨率 GTAO 滤波链</text>
+<text x="518" y="234" class="box-s mono">0.08 ms · 6 Draw</text>
+<text x="518" y="249" class="box-s">755×425 空间+时序 → 遮蔽图.G</text>
+<path d="M620 270 V290" class="arrow" marker-end="url(#arr)"/>
+<rect x="508" y="292" width="224" height="72" rx="4" fill="#eef2f8" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="518" y="312" class="box-t">S10 随机 SSR 与十级金字塔</text>
+<text x="518" y="328" class="box-s mono">0.22 ms · 14 CS</text>
+<text x="518" y="343" class="box-s">单图集 Hi-Z · 蓝噪声步进 · 10级 Mip</text>
+<text x="748" y="90" class="hdr mono">04 / SHADING · 光照与合成</text>
+<rect x="748" y="104" width="224" height="72" rx="4" fill="#fdf9ec" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="758" y="124" class="box-t">S11 延迟光照与 6向 PRT GI</text>
+<text x="758" y="140" class="box-s mono">0.13 ms · 5 Draw</text>
+<text x="758" y="155" class="box-s">6×192³ PRT + 48层探针 + 分簇光</text>
+<path d="M860 176 V196" class="arrow" marker-end="url(#arr)"/>
+<rect x="748" y="198" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="758" y="218" class="box-t">S12 角色边缘光·雾·天空</text>
+<text x="758" y="234" class="box-s mono">0.10 ms · 8 Draw</text>
+<text x="758" y="249" class="box-s">St==1 屏幕边缘光 · 高度雾 · 天空</text>
+<path d="M860 270 V290" class="arrow" marker-end="url(#arr)"/>
+<rect x="748" y="292" width="224" height="72" rx="4" fill="#eef5f0" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="758" y="312" class="box-t">S13 前向透明·结晶·特效</text>
+<text x="758" y="328" class="box-s mono">1.49 ms · 198 Draw</text>
+<text x="758" y="343" class="box-s">结晶/水体/云带 + 伴生泛光掩码</text>
+<text x="988" y="90" class="hdr mono">05 / OUTPUT · 升采样与呈现</text>
+<rect x="988" y="104" width="224" height="72" rx="4" fill="#eef2f8" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="998" y="124" class="box-t">S14 AMD FSR3 时序升采样</text>
+<text x="998" y="140" class="box-s mono">0.42 ms · 9 CS</text>
+<text x="998" y="155" class="box-s">反应掩码 + 8-CS → 2560×1440</text>
+<path d="M1100 176 V196" class="arrow" marker-end="url(#arr)"/>
+<rect x="988" y="198" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="998" y="218" class="box-t">S15 32³ LUT · Bloom · 色调映射</text>
+<text x="998" y="234" class="box-s mono">0.16 ms · 19 Draw</text>
+<text x="998" y="249" class="box-s">16-Pass Bloom · ACES · 写下帧 SSR</text>
+<path d="M1100 270 V290" class="arrow" marker-end="url(#arr)"/>
+<rect x="988" y="292" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="998" y="312" class="box-t">S16 径向太阳光束与 3D 浮标</text>
+<text x="998" y="328" class="box-s mono">0.13 ms · 17 Draw</text>
+<text x="998" y="343" class="box-s">4×6-Tap 丁达尔光束 + 11组 3D 名牌</text>
+<path d="M1100 364 V384" class="arrow" marker-end="url(#arr)"/>
+<rect x="988" y="386" width="224" height="72" rx="4" fill="#fafbf7" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="998" y="406" class="box-t">S17 下一帧 Hi-Z 与异步回读</text>
+<text x="998" y="422" class="box-s mono">0.07 ms · 12 CS</text>
+<text x="998" y="437" class="box-s">10级最远深度 + 12万包围体回读</text>
+<path d="M1100 458 V478" class="arrow" marker-end="url(#arr)"/>
+<rect x="988" y="480" width="224" height="72" rx="4" fill="#fdf4e3" stroke="#cbd4c6" stroke-width="1.3"/>
+<text x="998" y="500" class="box-t">S18 原生 1440p HUD 与 Present</text>
+<text x="998" y="516" class="box-s mono">0.78 ms · 130 Draw</text>
+<text x="998" y="531" class="box-s">127 UI Draw → sRGB+Y翻 → Present</text>
+<path d="M252 420 C260 420, 260 140, 266 140" class="arrow" marker-end="url(#arr)"/>
+<path d="M492 328 C500 328, 500 140, 506 140" class="arrow" marker-end="url(#arr)"/>
+<path d="M732 328 C740 328, 740 140, 746 140" class="arrow" marker-end="url(#arr)"/>
+<path d="M972 328 C980 328, 980 140, 986 140" class="arrow" marker-end="url(#arr)"/>
+<rect x="28" y="582" width="1184" height="58" rx="4" fill="#efefe7" stroke="#d4c694" stroke-width="1.2"/>
+<text x="42" y="604" class="hdr">跨帧时序历史与持久缓存总线（Temporal &amp; Persistent Feedback）</text>
+<text x="42" y="624" class="box-s mono">① HIZFurthestTex (S17→下帧S02)   ② 主光静态级联缓存 (跨帧复用)   ③ GTAO 时序历史 (S09)   ④ SSR 场景色与辐射度历史 (S15→下帧S10)   ⑤ FSR3 历史帧与亮度 (S14)</text>
+</svg>

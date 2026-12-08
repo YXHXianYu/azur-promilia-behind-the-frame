@@ -1,0 +1,1 @@
+{"id":"r3088-e16734","resource":"3088","eventId":16734,"name":"TempBuffer 70 755x425","format":"R8_UNORM","flip":true,"arraySize":1,"planes":[{"mip":0,"layer":0,"w":755,"h":425,"d":1,"format":"R8_UNORM","slices":[[{"x":0,"y":0,"w":512,"h":425,"url":"data/4918357cb05e657b8ff8303643142d38.txb"},{"x":512,"y":0,"w":243,"h":425,"url":"data/25229d35299f26d06a16a8c42ff46ada.txb"}]]}]}

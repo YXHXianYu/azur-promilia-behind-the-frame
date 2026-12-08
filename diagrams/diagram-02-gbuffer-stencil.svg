@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560">
+
+<style>
+  text { font-family: "PingFang SC","Microsoft YaHei","Segoe UI",sans-serif; fill: #202526; }
+  .mono { font-family: "Cascadia Code",Consolas,monospace; }
+  .title { font-size: 18px; font-weight: 700; fill: #202526; }
+  .sub { font-size: 11px; fill: #626e62; }
+  .hdr { font-size: 11px; font-weight: 700; fill: #53604f; letter-spacing: 0.8px; }
+  .box-t { font-size: 12px; font-weight: 700; fill: #202526; }
+  .box-s { font-size: 10px; fill: #59645c; }
+  .badge { font-size: 9.5px; font-weight: 700; fill: #7c5c12; }
+  .arrow { stroke: #7b8a82; stroke-width: 1.5; fill: none; }
+  .arrow-res { stroke: #b39443; stroke-width: 1.5; stroke-dasharray: 5 3; fill: none; }
+</style>
+<defs>
+  <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8z" fill="#7b8a82"/>
+  </marker>
+  <marker id="arr-res" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8z" fill="#b39443"/>
+  </marker>
+</defs>
+
+<rect width="1120" height="560" fill="#f7f7f3"/>
+<text x="28" y="34" class="title">五 MRT G-Buffer 通道内存布局与 8-bit Stencil 路由表</text>
+<text x="28" y="54" class="sub mono">主几何阶段 · 分辨率 1510×850（~59% 缩放） · 总像素带宽 28 字节/像素（含 D32S8）</text>
+<text x="28" y="94" class="box-t">MRT0 · 场景 HDR</text>
+<text x="28" y="110" class="box-s mono">R11G11B10_FLOAT · 4B</text>
+<rect x="215.0" y="76" width="196.0" height="28" fill="#f5e3c2" stroke="#8d9991" stroke-width="1"/>
+<text x="313.0" y="94" text-anchor="middle" class="box-s mono">R (11-bit Float)</text>
+<rect x="411.0" y="76" width="196.0" height="28" fill="#e2eed8" stroke="#8d9991" stroke-width="1"/>
+<text x="509.0" y="94" text-anchor="middle" class="box-s mono">G (11-bit Float)</text>
+<rect x="607.0" y="76" width="168.0" height="28" fill="#d8e7f4" stroke="#8d9991" stroke-width="1"/>
+<text x="691.0" y="94" text-anchor="middle" class="box-s mono">B (10-bit Float)</text>
+<text x="215" y="122" class="box-s">角色预着色 HDR 颜色直写 / 场景自发光起始缓冲，延迟光照后以加法累加</text>
+<text x="28" y="156" class="box-t">MRT1 · 基础色与材质</text>
+<text x="28" y="172" class="box-s mono">R8G8B8A8_SRGB · 4B</text>
+<rect x="215.0" y="138" width="140.0" height="28" fill="#f5e3c2" stroke="#8d9991" stroke-width="1"/>
+<text x="285.0" y="156" text-anchor="middle" class="box-s mono">R (8b)</text>
+<rect x="355.0" y="138" width="140.0" height="28" fill="#e2eed8" stroke="#8d9991" stroke-width="1"/>
+<text x="425.0" y="156" text-anchor="middle" class="box-s mono">G (8b)</text>
+<rect x="495.0" y="138" width="140.0" height="28" fill="#d8e7f4" stroke="#8d9991" stroke-width="1"/>
+<text x="565.0" y="156" text-anchor="middle" class="box-s mono">B (8b)</text>
+<rect x="635.0" y="138" width="140.0" height="28" fill="#eedcf4" stroke="#8d9991" stroke-width="1"/>
+<text x="705.0" y="156" text-anchor="middle" class="box-s mono">A: 材质ID (8b)</text>
+<text x="215" y="184" class="box-s">RGB = Albedo 基础色（角色复制预着色） · A = 8-bit 材质 ID (2植被/4角色/5头发/7场景/12地形)</text>
+<text x="28" y="218" class="box-t">MRT2 · 世界法线</text>
+<text x="28" y="234" class="box-s mono">R10G10B10A2_UNORM · 4B</text>
+<rect x="215.0" y="200" width="168.0" height="28" fill="#f5e3c2" stroke="#8d9991" stroke-width="1"/>
+<text x="299.0" y="218" text-anchor="middle" class="box-s mono">N.x ×0.5+0.5 (10b)</text>
+<rect x="383.0" y="200" width="168.0" height="28" fill="#e2eed8" stroke="#8d9991" stroke-width="1"/>
+<text x="467.0" y="218" text-anchor="middle" class="box-s mono">N.y ×0.5+0.5 (10b)</text>
+<rect x="551.0" y="200" width="168.0" height="28" fill="#d8e7f4" stroke="#8d9991" stroke-width="1"/>
+<text x="635.0" y="218" text-anchor="middle" class="box-s mono">N.z ×0.5+0.5 (10b)</text>
+<rect x="719.0" y="200" width="56.0" height="28" fill="#eedcf4" stroke="#8d9991" stroke-width="1"/>
+<text x="747.0" y="218" text-anchor="middle" class="box-s mono">A(2b)</text>
+<text x="215" y="246" class="box-s">直接编码世界空间法线（非八面体，延迟光照直接 N×2-1 解码） · A = 2-bit 角色标志</text>
+<text x="28" y="280" class="box-t">MRT3 · PBR 参数</text>
+<text x="28" y="296" class="box-s mono">R8G8B8A8_UNORM · 4B</text>
+<rect x="215.0" y="262" width="140.0" height="28" fill="#f5e3c2" stroke="#8d9991" stroke-width="1"/>
+<text x="285.0" y="280" text-anchor="middle" class="box-s mono">R: Roughness</text>
+<rect x="355.0" y="262" width="140.0" height="28" fill="#e2eed8" stroke="#8d9991" stroke-width="1"/>
+<text x="425.0" y="280" text-anchor="middle" class="box-s mono">G: Metallic/Sub</text>
+<rect x="495.0" y="262" width="140.0" height="28" fill="#d8e7f4" stroke="#8d9991" stroke-width="1"/>
+<text x="565.0" y="280" text-anchor="middle" class="box-s mono">B: Baked AO</text>
+<rect x="635.0" y="262" width="140.0" height="28" fill="#eedcf4" stroke="#8d9991" stroke-width="1"/>
+<text x="705.0" y="280" text-anchor="middle" class="box-s mono">A: Shadow/Mask</text>
+<text x="215" y="308" class="box-s">场景 PBR 参数（角色固定写 [1, 1, 0, 0] 跳过延迟镜面）</text>
+<text x="28" y="342" class="box-t">MRT4 · 运动矢量</text>
+<text x="28" y="358" class="box-s mono">R16G16_FLOAT · 4B</text>
+<rect x="215.0" y="324" width="280.0" height="28" fill="#f5e3c2" stroke="#8d9991" stroke-width="1"/>
+<text x="355.0" y="342" text-anchor="middle" class="box-s mono">R: Velocity.x (16-bit Half)</text>
+<rect x="495.0" y="324" width="280.0" height="28" fill="#e2eed8" stroke="#8d9991" stroke-width="1"/>
+<text x="635.0" y="342" text-anchor="middle" class="box-s mono">G: Velocity.y (16-bit Half)</text>
+<text x="215" y="370" class="box-s">动态角色与描边（含上帧外扩位）写入屏幕速度；阶段 7 按 St≠1 补全静态背景相机速度</text>
+<text x="28" y="404" class="box-t">DSV · 主深度模板</text>
+<text x="28" y="420" class="box-s mono">D32_FLOAT_S8_UINT · 8B</text>
+<rect x="215.0" y="386" width="347.2" height="28" fill="#e5e8e6" stroke="#8d9991" stroke-width="1"/>
+<text x="388.6" y="404" text-anchor="middle" class="box-s mono">Reversed-Z Depth (32-bit Float)</text>
+<rect x="562.2" y="386" width="128.8" height="28" fill="#f7e0a3" stroke="#8d9991" stroke-width="1"/>
+<text x="626.6" y="404" text-anchor="middle" class="box-s mono">Stencil (8b)</text>
+<rect x="691.0" y="386" width="84.0" height="28" fill="#eceee8" stroke="#8d9991" stroke-width="1"/>
+<text x="733.0" y="404" text-anchor="middle" class="box-s mono">Pad (24b)</text>
+<text x="215" y="432" class="box-s">Reversed-Z 主深度（近=1, 远=0, 清除=0） + 8-bit Stencil 控制全帧场景/植被/角色多阶段路由</text>
+<rect x="805" y="76" width="290" height="404" rx="5" fill="#fafbf7" stroke="#cab77f" stroke-width="1.4"/>
+<text x="819" y="102" class="box-t">实测 Stencil 路由表（几何末尾）</text>
+<rect x="819" y="115" width="10" height="10" rx="2" fill="#202526"/>
+<text x="835" y="124" class="box-t mono" style="font-size:11px">0</text>
+<text x="1081" y="124" text-anchor="end" class="badge mono">22.97%</text>
+<text x="835" y="139" class="box-s" style="font-size:9.5px">天空背景（跳过延迟光照，由天空穹顶填充）</text>
+<rect x="819" y="157" width="10" height="10" rx="2" fill="#d89c28"/>
+<text x="835" y="166" class="box-t mono" style="font-size:11px">1</text>
+<text x="1081" y="166" text-anchor="end" class="badge mono">2.33%</text>
+<text x="835" y="181" class="box-s" style="font-size:9.5px">角色身体/服饰/最终面部（跳过延迟，触发边缘光）</text>
+<rect x="819" y="199" width="10" height="10" rx="2" fill="#b87a24"/>
+<text x="835" y="208" class="box-t mono" style="font-size:11px">3 → 2</text>
+<text x="1081" y="208" text-anchor="end" class="badge mono">过渡态</text>
+<text x="835" y="223" class="box-s" style="font-size:9.5px">面部初绘(3) → 刘海偏移模板挖空(2) → 重绘回(1)</text>
+<rect x="819" y="241" width="10" height="10" rx="2" fill="#c84c44"/>
+<text x="835" y="250" class="box-t mono" style="font-size:11px">5 (1|4)</text>
+<text x="1081" y="250" text-anchor="end" class="badge mono">0.23%</text>
+<text x="835" y="265" class="box-s" style="font-size:9.5px">头发 / 透发眉毛 / 透发眼部三层高光</text>
+<rect x="819" y="283" width="10" height="10" rx="2" fill="#b44896"/>
+<text x="835" y="292" class="box-t mono" style="font-size:11px">13 (5|8)</text>
+<text x="1081" y="292" text-anchor="end" class="badge mono">0.06%</text>
+<text x="835" y="307" class="box-s" style="font-size:9.5px">头发遮盖脸部隔离区（防止眼部透出额头）</text>
+<rect x="819" y="325" width="10" height="10" rx="2" fill="#3d8c7c"/>
+<text x="835" y="334" class="box-t mono" style="font-size:11px">32 (0x20)</text>
+<text x="1081" y="334" text-anchor="end" class="badge mono">44.85%</text>
+<text x="835" y="349" class="box-s" style="font-size:9.5px">场景不透明几何与地形 → 走主延迟着色</text>
+<rect x="819" y="367" width="10" height="10" rx="2" fill="#487eb8"/>
+<text x="835" y="376" class="box-t mono" style="font-size:11px">64 (0x40)</text>
+<text x="1081" y="376" text-anchor="end" class="badge mono">17.35%</text>
+<text x="835" y="391" class="box-s" style="font-size:9.5px">树木叶片与花丛 → 走植被透射延迟分支</text>
+<rect x="819" y="409" width="10" height="10" rx="2" fill="#6ca438"/>
+<text x="835" y="418" class="box-t mono" style="font-size:11px">96 (64|32)</text>
+<text x="1081" y="418" text-anchor="end" class="badge mono">12.20%</text>
+<text x="835" y="433" class="box-s" style="font-size:9.5px">交互草地（同时命中位 32 与 64）</text>
+</svg>

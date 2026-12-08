@@ -1,0 +1,1 @@
+{"id":"r35368-e1898","resource":"35368","eventId":1898,"name":"GPUDrivenTerrainLodMap","format":"R8G8B8A8_UNORM","flip":false,"arraySize":1,"planes":[{"mip":0,"layer":0,"w":24,"h":24,"d":1,"format":"R8G8B8A8_UNORM","slices":[[{"x":0,"y":0,"w":24,"h":24,"url":"data/1087e0de76664a2af395b60b149ccc47.txb"}]]}]}

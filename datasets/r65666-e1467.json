@@ -1,0 +1,1 @@
+{"id":"r65666-e1467","resource":"65666","eventId":1467,"name":"TempBuffer 312 64x64","format":"R16G16_FLOAT","flip":true,"arraySize":1,"planes":[{"mip":0,"layer":0,"w":64,"h":64,"d":1,"format":"R16G16_FLOAT","slices":[[{"x":0,"y":0,"w":64,"h":64,"url":"data/c6402af02b05d45263e3c81dbc93150e.txb"}]]}]}

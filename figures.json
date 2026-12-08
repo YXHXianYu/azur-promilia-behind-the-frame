@@ -1,0 +1,3830 @@
+{
+  "f000": {
+    "id": "f000",
+    "preview": "img/f000.webp",
+    "previewWidth": 1600,
+    "previewHeight": 900,
+    "caption": "最终呈现画面 · 2560×1440 · R8G8B8A8_SRGB",
+    "sources": [
+      {
+        "id": "r1114-e22488",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f001": {
+    "id": "f001",
+    "preview": "img/f001.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "ASM 阴影间接寻址表 AsmIndirectionTexture · R16G16B16A16_FLOAT",
+    "sources": [
+      {
+        "id": "r4034-e1416",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f002": {
+    "id": "f002",
+    "preview": "img/f002.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "3D 分簇局部光栅格（64³ 视锥切片平铺） · 1024×1024 · R8G8B8A8_UNORM",
+    "sources": [
+      {
+        "id": "r45355-e1433",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 4.0,
+      "limits": null
+    }
+  },
+  "f003": {
+    "id": "f003",
+    "preview": "img/f003.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "帧首双通道辅助交互场 · 64×64 · R16G16_FLOAT",
+    "sources": [
+      {
+        "id": "r65666-e1467",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "signed",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f004": {
+    "id": "f004",
+    "preview": "img/f004.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "植被交互折弯场（角色踩踏推开向量） · 256×256 · R8_SNORM",
+    "sources": [
+      {
+        "id": "r63122-e1487",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "signed",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f005": {
+    "id": "f005",
+    "preview": "img/f005.webp",
+    "previewWidth": 528,
+    "previewHeight": 528,
+    "caption": "GPU-Driven 地形四叉树 LOD 图 GPUDrivenTerrainLodMap · 24×24 · RGBA8",
+    "sources": [
+      {
+        "id": "r35368-e1898",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 8.0,
+      "limits": null
+    }
+  },
+  "f006": {
+    "id": "f006",
+    "preview": "img/f006.webp",
+    "previewWidth": 528,
+    "previewHeight": 528,
+    "caption": "GPUDrivenTerrainLodMap · R 通道（细分层级编码）",
+    "sources": [
+      {
+        "id": "r35368-e1898",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 8.0,
+      "limits": null
+    }
+  },
+  "f007": {
+    "id": "f007",
+    "preview": "img/f007.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "地形块 Min/Max 高度图阵列 · Layer 0 · 32×32",
+    "sources": [
+      {
+        "id": "r35090-e1898",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f008": {
+    "id": "f008",
+    "preview": "img/f008.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "地形块 Min/Max 高度图阵列 · Layer 1 · 32×32",
+    "sources": [
+      {
+        "id": "r35090-e1898",
+        "mip": 0,
+        "layer": 1
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f009": {
+    "id": "f009",
+    "preview": "img/f009.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "角色与动态物体高精阴影图集 · 2048×2048 · D16",
+    "sources": [
+      {
+        "id": "r46397-e2063",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f010": {
+    "id": "f010",
+    "preview": "img/f010.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "高精阴影槽位 0（主角 512×512 视口） · [0,0,512,512]",
+    "sources": [
+      {
+        "id": "r46397-e2063",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f011": {
+    "id": "f011",
+    "preview": "img/f011.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "高精阴影槽位（NPC/奇波 512×512 视口） · [0,1024,512,1536]",
+    "sources": [
+      {
+        "id": "r46397-e2063",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": [
+        0,
+        1024,
+        512,
+        1536
+      ],
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f012": {
+    "id": "f012",
+    "preview": "img/f012.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "高精阴影小槽位区（256² 与 128² 混排） · [0,512,512,1024]",
+    "sources": [
+      {
+        "id": "r46397-e2063",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f013": {
+    "id": "f013",
+    "preview": "img/f013.webp",
+    "previewWidth": 512,
+    "previewHeight": 256,
+    "caption": "天空漫反射辐照度图（经纬卷积） · 128×64 · R11G11B10_FLOAT",
+    "sources": [
+      {
+        "id": "r810-e2090",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f014": {
+    "id": "f014",
+    "preview": "img/f014.webp",
+    "previewWidth": 1600,
+    "previewHeight": 533,
+    "caption": "主光静态缓存级联图集 _MainLightShadowAtlas · 6144×2048 · D16",
+    "sources": [
+      {
+        "id": "r646-e2590",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f015": {
+    "id": "f015",
+    "preview": "img/f015.webp",
+    "previewWidth": 1600,
+    "previewHeight": 533,
+    "caption": "主光动态工作级联图集 _MainLightShadowWorkingAtlas · 6144×2048 · D16",
+    "sources": [
+      {
+        "id": "r2824-e3384",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f016": {
+    "id": "f016",
+    "preview": "img/f016.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "主光工作阴影 · Cascade 0（近景 2048×2048）",
+    "sources": [
+      {
+        "id": "r2824-e3384",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": [
+        0,
+        0,
+        2048,
+        2048
+      ],
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f017": {
+    "id": "f017",
+    "preview": "img/f017.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "主光工作阴影 · Cascade 1（中景 2048×2048）",
+    "sources": [
+      {
+        "id": "r2824-e3384",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": [
+        2048,
+        0,
+        4096,
+        2048
+      ],
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f018": {
+    "id": "f018",
+    "preview": "img/f018.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "主光工作阴影 · Cascade 2（远景 2048×2048）",
+    "sources": [
+      {
+        "id": "r2824-e3384",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": [
+        4096,
+        0,
+        6144,
+        2048
+      ],
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f019": {
+    "id": "f019",
+    "preview": "img/f019.webp",
+    "previewWidth": 720,
+    "previewHeight": 720,
+    "caption": "ASM 自适应阴影缓存 _ASMShadowDepthTexture · 样例层 A · 360×360 · D16",
+    "sources": [
+      {
+        "id": "r10273-e3384",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f020": {
+    "id": "f020",
+    "preview": "img/f020.webp",
+    "previewWidth": 720,
+    "previewHeight": 720,
+    "caption": "ASM 自适应阴影缓存 _ASMShadowDepthTexture · 样例层 B · 360×360 · D16",
+    "sources": [
+      {
+        "id": "r10273-e3384",
+        "mip": 0,
+        "layer": 9
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f021": {
+    "id": "f021",
+    "preview": "img/f021.webp",
+    "previewWidth": 720,
+    "previewHeight": 720,
+    "caption": "ASM 自适应阴影缓存 _ASMShadowDepthTexture · 样例层 C · 360×360 · D16",
+    "sources": [
+      {
+        "id": "r10273-e3384",
+        "mip": 0,
+        "layer": 294
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "f022": {
+    "id": "f022",
+    "preview": "img/f022.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "半分辨率地形预处理 MRT0（混合地表基础色） · 755×425 · RGBA8_SRGB",
+    "sources": [
+      {
+        "id": "r3050-e3437",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f023": {
+    "id": "f023",
+    "preview": "img/f023.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "半分辨率地形预处理 MRT1（地表法线/参数） · 755×425 · RGBA8_UNORM",
+    "sources": [
+      {
+        "id": "r3054-e3437",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f024": {
+    "id": "f024",
+    "preview": "img/f024.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "半分辨率地形预处理 MRT2（地表次级参数） · 755×425 · RGBA8_UNORM",
+    "sources": [
+      {
+        "id": "r3058-e3437",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f025": {
+    "id": "f025",
+    "preview": "img/f025.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "半分辨率地形深度快照 · 755×425 · R32_FLOAT",
+    "sources": [
+      {
+        "id": "r3062-e3437",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "depth",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f026": {
+    "id": "f026",
+    "preview": "img/f026.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "地形着色阵列 GPUTerrainTintMapArray · Layer 0",
+    "sources": [
+      {
+        "id": "r35202-e3425",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f027": {
+    "id": "f027",
+    "preview": "img/f027.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "地形材质层索引 layerIdMapArray · Layer 0",
+    "sources": [
+      {
+        "id": "r35307-e3425",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 8.0,
+      "limits": null
+    }
+  },
+  "f028": {
+    "id": "f028",
+    "preview": "img/f028.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "地形混合权重 GPUTerrainSplatWeightMaps2 · Layer 0",
+    "sources": [
+      {
+        "id": "r35296-e3425",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f029": {
+    "id": "f029",
+    "preview": "img/f029.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "植被与交互草地 Z-Prepass 后主深度 · 1510×850 · D32S8",
+    "sources": [
+      {
+        "id": "r3038-e4565",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "depth",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f030": {
+    "id": "f030",
+    "preview": "img/f030.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "主场景完整深度（Reversed-Z） · 1510×850 · D32S8",
+    "sources": [
+      {
+        "id": "r3038-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "depth",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f031": {
+    "id": "f031",
+    "preview": "img/f031.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT0（角色预着色 HDR 与场景自发光） · 1510×850 · R11G11B10_FLOAT",
+    "sources": [
+      {
+        "id": "r3216-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f032": {
+    "id": "f032",
+    "preview": "img/f032.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT1（表面基础色 Albedo RGB） · 1510×850 · RGBA8_SRGB",
+    "sources": [
+      {
+        "id": "r3026-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f033": {
+    "id": "f033",
+    "preview": "img/f033.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT1 Alpha · 8-bit 材质 ID 伪彩（2=植被 / 4=角色体 / 5=头发 / 7=场景 / 12=地形）",
+    "sources": [
+      {
+        "id": "r3026-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 3,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f034": {
+    "id": "f034",
+    "preview": "img/f034.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT2（直接世界空间法线 N×0.5+0.5） · 1510×850 · R10G10B10A2",
+    "sources": [
+      {
+        "id": "r3030-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "normal",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f035": {
+    "id": "f035",
+    "preview": "img/f035.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT2 · A 通道（2-bit 标志位）",
+    "sources": [
+      {
+        "id": "r3030-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 3,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f036": {
+    "id": "f036",
+    "preview": "img/f036.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT3（PBR 材质参数 RGB 综合） · 1510×850 · RGBA8_UNORM",
+    "sources": [
+      {
+        "id": "r3034-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f037": {
+    "id": "f037",
+    "preview": "img/f037.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT3 · R 通道（粗糙度 / 材质控制）",
+    "sources": [
+      {
+        "id": "r3034-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f038": {
+    "id": "f038",
+    "preview": "img/f038.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT3 · G 通道（金属度 / 次级参数）",
+    "sources": [
+      {
+        "id": "r3034-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 1,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f039": {
+    "id": "f039",
+    "preview": "img/f039.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT3 · B 通道（烘焙 AO / 遮蔽）",
+    "sources": [
+      {
+        "id": "r3034-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 2,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f040": {
+    "id": "f040",
+    "preview": "img/f040.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT3 · A 通道（阴影接收与标志）",
+    "sources": [
+      {
+        "id": "r3034-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 3,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f041": {
+    "id": "f041",
+    "preview": "img/f041.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "G-Buffer MRT4 · 动态物体运动矢量（几何阶段末尾） · 1510×850 · R16G16_FLOAT",
+    "sources": [
+      {
+        "id": "r2892-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "signed",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 80.0,
+      "limits": null
+    }
+  },
+  "f042": {
+    "id": "f042",
+    "preview": "img/f042.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "五 MRT 结束后的 8-bit Stencil 路由伪彩（0/1/5/13/32/64/96）",
+    "sources": [
+      {
+        "id": "r3038-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "stencil palette",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f043": {
+    "id": "f043",
+    "preview": "img/f043.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "Stencil 位域路由 · 角色区域（Stencil & 1 ≠ 0，共 33,699 像素）",
+    "sources": [
+      {
+        "id": "r3038-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "stencil mask",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f044": {
+    "id": "f044",
+    "preview": "img/f044.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "Stencil 位域路由 · 植被与草地区域（Stencil & 64 ≠ 0，共 379,264 像素）",
+    "sources": [
+      {
+        "id": "r3038-e16379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "stencil mask",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f045": {
+    "id": "f045",
+    "preview": "img/f045.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "主角主服饰基础色 tex_04_cloth_014_d · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r48870",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f046": {
+    "id": "f046",
+    "preview": "img/f046.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "主角主服饰切线法线 tex_04_cloth_014_n · BC7_UNORM",
+    "sources": [
+      {
+        "id": "r48872",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f047": {
+    "id": "f047",
+    "preview": "img/f047.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "主角主服饰 ILM 综合图 tex_04_cloth_014_ilm · RGB",
+    "sources": [
+      {
+        "id": "r48868",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f048": {
+    "id": "f048",
+    "preview": "img/f048.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "cloth_014_ilm · R 通道（高光/金属响应）",
+    "sources": [
+      {
+        "id": "r48868",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f049": {
+    "id": "f049",
+    "preview": "img/f049.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "cloth_014_ilm · G 通道（AO / 内阴影偏移）",
+    "sources": [
+      {
+        "id": "r48868",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 1,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f050": {
+    "id": "f050",
+    "preview": "img/f050.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "cloth_014_ilm · B 通道（粗糙度 / 高光宽度）",
+    "sources": [
+      {
+        "id": "r48868",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 2,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f051": {
+    "id": "f051",
+    "preview": "img/f051.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "cloth_014_ilm · A 通道（材质分区 / Ramp 行索引）",
+    "sources": [
+      {
+        "id": "r48868",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 3,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f052": {
+    "id": "f052",
+    "preview": "img/f052.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "通用金属 Matcap · tex_common_common_metalmap · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r11028",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f053": {
+    "id": "f053",
+    "preview": "img/f053.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "服饰附加高光 Matcap · tex_common_common_addmatcap008 · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r48866",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f054": {
+    "id": "f054",
+    "preview": "img/f054.webp",
+    "previewWidth": 512,
+    "previewHeight": 20,
+    "caption": "角色服饰明暗梯度 Ramp · tex_common_common_01_cloth__prm0 · RGBA8_SRGB",
+    "sources": [
+      {
+        "id": "r11019",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f055": {
+    "id": "f055",
+    "preview": "img/f055.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "服饰上装/透明层基础色 tex_04_clothtrans_014_d · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r48854",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f056": {
+    "id": "f056",
+    "preview": "img/f056.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "狐尾材质基础色 tex_04_clothtail_014_d · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r48860",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f057": {
+    "id": "f057",
+    "preview": "img/f057.webp",
+    "previewWidth": 630,
+    "previewHeight": 910,
+    "caption": "步骤 1 · 主角上装与披风直写 HDR（MRT0） · 局部放大",
+    "sources": [
+      {
+        "id": "r3216-e14400",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e14421",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        650,
+        310,
+        965,
+        765
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f058": {
+    "id": "f058",
+    "preview": "img/f058.webp",
+    "previewWidth": 630,
+    "previewHeight": 910,
+    "caption": "步骤 2 · 叠加距离自适应背面外扩描边后 · 局部放大",
+    "sources": [
+      {
+        "id": "r3216-e14421",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e14444",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        650,
+        310,
+        965,
+        765
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f059": {
+    "id": "f059",
+    "preview": "img/f059.webp",
+    "previewWidth": 630,
+    "previewHeight": 910,
+    "caption": "步骤 3 · 叠加主角身体皮肤、裙装与长靴着色 · 局部放大",
+    "sources": [
+      {
+        "id": "r3216-e14444",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e14478",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        650,
+        310,
+        965,
+        765
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f060": {
+    "id": "f060",
+    "preview": "img/f060.webp",
+    "previewWidth": 630,
+    "previewHeight": 910,
+    "caption": "步骤 4 · 叠加身体与服饰外轮廓描边后 · 局部放大",
+    "sources": [
+      {
+        "id": "r3216-e14478",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e14501",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        650,
+        310,
+        965,
+        765
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f061": {
+    "id": "f061",
+    "preview": "img/f061.webp",
+    "previewWidth": 630,
+    "previewHeight": 910,
+    "caption": "步骤 5 · 叠加狐尾毛绒着色与描边后 · 局部放大",
+    "sources": [
+      {
+        "id": "r3216-e14501",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e14540",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        650,
+        310,
+        965,
+        765
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f062": {
+    "id": "f062",
+    "preview": "img/f062.webp",
+    "previewWidth": 1600,
+    "previewHeight": 1600,
+    "caption": "主角头发基础色 tex_04_hair_006_d · BC7_UNORM",
+    "sources": [
+      {
+        "id": "r48898",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f063": {
+    "id": "f063",
+    "preview": "img/f063.webp",
+    "previewWidth": 512,
+    "previewHeight": 20,
+    "caption": "头发明暗梯度 Ramp · tex_common_common_01_hair__prm0 · RGBA8_SRGB",
+    "sources": [
+      {
+        "id": "r11053",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f064": {
+    "id": "f064",
+    "preview": "img/f064.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "头发各向异性高光带纹理 tex_common_common_hairmap · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r11057",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f065": {
+    "id": "f065",
+    "preview": "img/f065.webp",
+    "previewWidth": 680,
+    "previewHeight": 680,
+    "caption": "头发主着色（各向异性天使环，Stencil=5） · 头部特写",
+    "sources": [
+      {
+        "id": "r3216-e14592",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e14619",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        685,
+        340,
+        855,
+        510
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f066": {
+    "id": "f066",
+    "preview": "img/f066.webp",
+    "previewWidth": 680,
+    "previewHeight": 680,
+    "caption": "叠加头发外扩描边后 · 头部特写",
+    "sources": [
+      {
+        "id": "r3216-e14619",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e14644",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        685,
+        340,
+        855,
+        510
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f067": {
+    "id": "f067",
+    "preview": "img/f067.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "面部基础色 tex_04_01_human_d · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r47740",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f068": {
+    "id": "f068",
+    "preview": "img/f068.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "面部 SDF 阴影场 tex_04_01_human_sdf · RGB",
+    "sources": [
+      {
+        "id": "r15371",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f069": {
+    "id": "f069",
+    "preview": "img/f069.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "面部 SDF · R 通道（主光照阈值场）",
+    "sources": [
+      {
+        "id": "r15371",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f070": {
+    "id": "f070",
+    "preview": "img/f070.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "面部 SDF · G 通道（鼻梁/颧骨过渡控制）",
+    "sources": [
+      {
+        "id": "r15371",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 1,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f071": {
+    "id": "f071",
+    "preview": "img/f071.webp",
+    "previewWidth": 512,
+    "previewHeight": 20,
+    "caption": "面部专用 Ramp · tex_common_common_01_face__prm0 · RGBA8_SRGB",
+    "sources": [
+      {
+        "id": "r11075",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f072": {
+    "id": "f072",
+    "preview": "img/f072.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "面部妆容与高光遮罩 tex_04_head_029_m · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r47744",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f073": {
+    "id": "f073",
+    "preview": "img/f073.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "眼部虹膜基础色 tex_04_eye_029_d · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r48904",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f074": {
+    "id": "f074",
+    "preview": "img/f074.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "眼部高光层 1 · tex_04_eye_029_h1 · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r48910",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f075": {
+    "id": "f075",
+    "preview": "img/f075.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "眼部高光层 2 · tex_04_eye_029_h2 · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r48909",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f076": {
+    "id": "f076",
+    "preview": "img/f076.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "眼部通用高光层 3 · tex_common_common_eye_h3 · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r48911",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f077": {
+    "id": "f077",
+    "preview": "img/f077.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "眉毛纹理 tex_common_common_eyebrow_d · BC7_SRGB",
+    "sources": [
+      {
+        "id": "r11076",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f078": {
+    "id": "f078",
+    "preview": "img/f078.webp",
+    "previewWidth": 680,
+    "previewHeight": 680,
+    "caption": "面部步骤 1 · 首次 SDF 柔和明暗着色（Stencil=3） · 头部特写",
+    "sources": [
+      {
+        "id": "r3216-e14644",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e15691",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        685,
+        340,
+        855,
+        510
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f079": {
+    "id": "f079",
+    "preview": "img/f079.webp",
+    "previewWidth": 680,
+    "previewHeight": 680,
+    "caption": "面部步骤 2 · 穿透刘海半透明叠加眉毛（Stencil=5） · 头部特写",
+    "sources": [
+      {
+        "id": "r3216-e15691",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e16054",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        685,
+        340,
+        855,
+        510
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f080": {
+    "id": "f080",
+    "preview": "img/f080.webp",
+    "previewWidth": 680,
+    "previewHeight": 680,
+    "caption": "面部步骤 3 · 透发眼部三层动态高光叠加（Stencil=5） · 头部特写",
+    "sources": [
+      {
+        "id": "r3216-e16054",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e16129",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        685,
+        340,
+        855,
+        510
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f081": {
+    "id": "f081",
+    "preview": "img/f081.webp",
+    "previewWidth": 680,
+    "previewHeight": 680,
+    "caption": "面部步骤 4 · 刘海偏移模板投影后的面部阴影重绘完成态 · 头部特写",
+    "sources": [
+      {
+        "id": "r3216-e16129",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e16239",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        685,
+        340,
+        855,
+        510
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f082": {
+    "id": "f082",
+    "preview": "img/f082.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "半分辨率世界空间法线（供 GTAO 读取） · 755×425 · R10G10B10A2_UNORM",
+    "sources": [
+      {
+        "id": "r3072-e16403",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "normal",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f083": {
+    "id": "f083",
+    "preview": "img/f083.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "补全静态场景相机运动后的全屏运动矢量（St≠1） · 1510×850 · R16G16_FLOAT",
+    "sources": [
+      {
+        "id": "r2892-e16421",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "signed",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 80.0,
+      "limits": null
+    }
+  },
+  "f084": {
+    "id": "f084",
+    "preview": "img/f084.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "全屏运动矢量 · R 通道（水平速度）",
+    "sources": [
+      {
+        "id": "r2892-e16421",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "signed",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 80.0,
+      "limits": null
+    }
+  },
+  "f085": {
+    "id": "f085",
+    "preview": "img/f085.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "全屏运动矢量 · G 通道（垂直速度）",
+    "sources": [
+      {
+        "id": "r2892-e16421",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "signed",
+      "channel": 1,
+      "z": null,
+      "crop": null,
+      "scale": 80.0,
+      "limits": null
+    }
+  },
+  "f086": {
+    "id": "f086",
+    "preview": "img/f086.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "屏幕空间接触阴影（短距离光线步进） · 1510×850 · R8_UNORM",
+    "sources": [
+      {
+        "id": "r45721-e16434",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f087": {
+    "id": "f087",
+    "preview": "img/f087.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "全屏主光屏幕阴影（CSM + 360 层 ASM + 接触阴影，R 通道） · 1510×850",
+    "sources": [
+      {
+        "id": "r40730-e16467",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f088": {
+    "id": "f088",
+    "preview": "img/f088.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "叠加 11 组角色高精阴影体后的屏幕阴影（R 通道） · 1510×850",
+    "sources": [
+      {
+        "id": "r40730-e16467",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r40730-e16699",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f089": {
+    "id": "f089",
+    "preview": "img/f089.webp",
+    "previewWidth": 880,
+    "previewHeight": 500,
+    "caption": "主角脚下地面阴影投影前后对比（叠加 512² 角色阴影体） · 局部特写",
+    "sources": [
+      {
+        "id": "r40730-e16467",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r40730-e16699",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": [
+        640,
+        560,
+        1080,
+        810
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f090": {
+    "id": "f090",
+    "preview": "img/f090.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "半分辨率 GTAO 原始估计 · 755×425 · R8_UNORM",
+    "sources": [
+      {
+        "id": "r3084-e16716",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f091": {
+    "id": "f091",
+    "preview": "img/f091.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "GTAO 水平双边保边滤波 · 755×425 · R8_UNORM",
+    "sources": [
+      {
+        "id": "r3088-e16734",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f092": {
+    "id": "f092",
+    "preview": "img/f092.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "GTAO 垂直双边保边滤波 · 755×425 · R8_UNORM",
+    "sources": [
+      {
+        "id": "r3084-e16745",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f093": {
+    "id": "f093",
+    "preview": "img/f093.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "GTAO 时序累积 [Main Camera]_GTAOTempRT_1 · R 通道（AO） · 755×425",
+    "sources": [
+      {
+        "id": "r2846-e16765",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f094": {
+    "id": "f094",
+    "preview": "img/f094.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "GTAO 时序累积 [Main Camera]_GTAOTempRT_1 · G 通道（历史权重/置信度）",
+    "sources": [
+      {
+        "id": "r2846-e16765",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 1,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f095": {
+    "id": "f095",
+    "preview": "img/f095.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "GTAO 全分辨率双边升采样写回（屏幕遮蔽图 G 通道） · 1510×850",
+    "sources": [
+      {
+        "id": "r40730-e16797",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 1,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f096": {
+    "id": "f096",
+    "preview": "img/f096.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "双通道屏幕遮蔽汇总图（R=主光与角色阴影，G=GTAO） · 1510×850",
+    "sources": [
+      {
+        "id": "r40730-e16797",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f097": {
+    "id": "f097",
+    "preview": "img/f097.webp",
+    "previewWidth": 1139,
+    "previewHeight": 432,
+    "caption": "SSSR 单图集打包 Hi-Z · [Main Camera]_SSSRHiZ · 1139×432 · R32_FLOAT",
+    "sources": [
+      {
+        "id": "r2878-e16824",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "depth",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f098": {
+    "id": "f098",
+    "preview": "img/f098.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "SSSR 读取的上一帧场景颜色 [Main Camera]_SSRTempRT · 755×425 · R11G11B10_FLOAT",
+    "sources": [
+      {
+        "id": "r2854-e16847",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f099": {
+    "id": "f099",
+    "preview": "img/f099.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "蓝噪声随机光线步进原始反射 · 755×425 · RGBA16F",
+    "sources": [
+      {
+        "id": "r3107-e16847",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f100": {
+    "id": "f100",
+    "preview": "img/f100.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "邻域光线空间重用与 BRDF 权重解析 · 755×425 · RGBA16F",
+    "sources": [
+      {
+        "id": "r3102-e16867",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f101": {
+    "id": "f101",
+    "preview": "img/f101.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "时序累积反射辐射度 RadianceHist0 · 755×425 · RGBA16F",
+    "sources": [
+      {
+        "id": "r2858-e16893",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f102": {
+    "id": "f102",
+    "preview": "img/f102.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "RadianceHist0 · A 通道（反射命中置信度 / 历史权重）",
+    "sources": [
+      {
+        "id": "r2858-e16893",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 3,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f103": {
+    "id": "f103",
+    "preview": "img/f103.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "时序反射方差估计 VarianceHist0 · 755×425 · R16_FLOAT",
+    "sources": [
+      {
+        "id": "r2868-e16893",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 8.0,
+      "limits": null
+    }
+  },
+  "f104": {
+    "id": "f104",
+    "preview": "img/f104.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "SSSR 粗糙度预滤波金字塔 · Mip 0（755×425）",
+    "sources": [
+      {
+        "id": "r3112-e17041",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f105": {
+    "id": "f105",
+    "preview": "img/f105.webp",
+    "previewWidth": 564,
+    "previewHeight": 318,
+    "caption": "SSSR 粗糙度预滤波金字塔 · Mip 2（188×106）",
+    "sources": [
+      {
+        "id": "r3112-e17041",
+        "mip": 2,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f106": {
+    "id": "f106",
+    "preview": "img/f106.webp",
+    "previewWidth": 517,
+    "previewHeight": 286,
+    "caption": "SSSR 粗糙度预滤波金字塔 · Mip 4（47×26）",
+    "sources": [
+      {
+        "id": "r3112-e17041",
+        "mip": 4,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f107": {
+    "id": "f107",
+    "preview": "img/f107.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "延迟光照 1 · 场景不透明几何与草地着色后（St 含位 32） · 1510×850",
+    "sources": [
+      {
+        "id": "r3216-e16379",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e17080",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f108": {
+    "id": "f108",
+    "preview": "img/f108.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "延迟光照 2 · 树木与植物叶片透射着色后（St=64） · 1510×850",
+    "sources": [
+      {
+        "id": "r3216-e17080",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e17103",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f109": {
+    "id": "f109",
+    "preview": "img/f109.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "延迟光照 3 · 叠加局部光体与分簇点光后 · 1510×850",
+    "sources": [
+      {
+        "id": "r3216-e17103",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e17153",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f110": {
+    "id": "f110",
+    "preview": "img/f110.webp",
+    "previewWidth": 576,
+    "previewHeight": 576,
+    "caption": "六向 PRT GI 体积 · +X 方向 · 192×192×192 · z=96",
+    "sources": [
+      {
+        "id": "r38394",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": 96,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f111": {
+    "id": "f111",
+    "preview": "img/f111.webp",
+    "previewWidth": 576,
+    "previewHeight": 576,
+    "caption": "六向 PRT GI 体积 · -X 方向 · 192×192×192 · z=96",
+    "sources": [
+      {
+        "id": "r38783",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": 96,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f112": {
+    "id": "f112",
+    "preview": "img/f112.webp",
+    "previewWidth": 576,
+    "previewHeight": 576,
+    "caption": "六向 PRT GI 体积 · +Y 天顶方向 · 192×192×192 · z=96",
+    "sources": [
+      {
+        "id": "r39172",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": 96,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f113": {
+    "id": "f113",
+    "preview": "img/f113.webp",
+    "previewWidth": 576,
+    "previewHeight": 576,
+    "caption": "六向 PRT GI 体积 · -Y 地表反弹方向 · 192×192×192 · z=96",
+    "sources": [
+      {
+        "id": "r39561",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": 96,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f114": {
+    "id": "f114",
+    "preview": "img/f114.webp",
+    "previewWidth": 576,
+    "previewHeight": 576,
+    "caption": "六向 PRT GI 体积 · +Z 方向 · 192×192×192 · z=96",
+    "sources": [
+      {
+        "id": "r39950",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": 96,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f115": {
+    "id": "f115",
+    "preview": "img/f115.webp",
+    "previewWidth": 576,
+    "previewHeight": 576,
+    "caption": "六向 PRT GI 体积 · -Z 方向 · 192×192×192 · z=96",
+    "sources": [
+      {
+        "id": "r40339",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": 96,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f116": {
+    "id": "f116",
+    "preview": "img/f116.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "盒投影反射探针阵列 _ReflProbeCubeArray · Layer 0 / Mip 0 · 128×128",
+    "sources": [
+      {
+        "id": "r41925",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f117": {
+    "id": "f117",
+    "preview": "img/f117.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "盒投影反射探针阵列 _ReflProbeCubeArray · Layer 0 / Mip 3 · 16×16",
+    "sources": [
+      {
+        "id": "r41925",
+        "mip": 3,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f118": {
+    "id": "f118",
+    "preview": "img/f118.webp",
+    "previewWidth": 512,
+    "previewHeight": 512,
+    "caption": "盒投影反射探针阵列 _ReflProbeCubeArray · Layer 6（第 2 组探针）/ Mip 0",
+    "sources": [
+      {
+        "id": "r41925",
+        "mip": 0,
+        "layer": 6
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f119": {
+    "id": "f119",
+    "preview": "img/f119.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "Split-Sum 镜面 BRDF 查找表 IBL_PreIntegrated_BRDF_LUT · RGBA8_UNORM",
+    "sources": [
+      {
+        "id": "r376",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f120": {
+    "id": "f120",
+    "preview": "img/f120.webp",
+    "previewWidth": 1024,
+    "previewHeight": 1024,
+    "caption": "世界云影投射纹理 tex_cloudshadow_01__s1 · BC1_SRGB",
+    "sources": [
+      {
+        "id": "r34866",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f121": {
+    "id": "f121",
+    "preview": "img/f121.webp",
+    "previewWidth": 630,
+    "previewHeight": 910,
+    "caption": "角色屏幕空间深度边缘光（St==1）叠加前后对比 · 主角特写",
+    "sources": [
+      {
+        "id": "r3216-e17153",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e17196",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        650,
+        310,
+        965,
+        765
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f122": {
+    "id": "f122",
+    "preview": "img/f122.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "叠加远景大气高度雾与空气透视后 · 1510×850",
+    "sources": [
+      {
+        "id": "r3216-e17196",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e17207",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f123": {
+    "id": "f123",
+    "preview": "img/f123.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "绘制风格化天空穹顶、云层与天体后 · 1510×850",
+    "sources": [
+      {
+        "id": "r3216-e17207",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e17243",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f124": {
+    "id": "f124",
+    "preview": "img/f124.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "叠加角色半透明布料饰件（同步补写运动矢量）后 · 1510×850",
+    "sources": [
+      {
+        "id": "r3216-e17243",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e17300",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f125": {
+    "id": "f125",
+    "preview": "img/f125.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "前向透明组 1（次级半透明与环境层，26 Draw）绘制后 · 1510×850",
+    "sources": [
+      {
+        "id": "r3216-e17300",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e17944",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f126": {
+    "id": "f126",
+    "preview": "img/f126.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "前向透明与特效组 2（结晶、云带、水体、流光，169 Draw）完成 · 1510×850",
+    "sources": [
+      {
+        "id": "r3216-e17944",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e19930",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f127": {
+    "id": "f127",
+    "preview": "img/f127.webp",
+    "previewWidth": 760,
+    "previewHeight": 840,
+    "caption": "左侧巨型发光结晶前向透明合成前后对比 · 局部放大",
+    "sources": [
+      {
+        "id": "r3216-e17300",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r3216-e19930",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        140,
+        0,
+        520,
+        420
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f128": {
+    "id": "f128",
+    "preview": "img/f128.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "前向特效伴生辉光权重掩码（供 Bloom 预过滤加权） · 1510×850 · R16G16_FLOAT",
+    "sources": [
+      {
+        "id": "r3224-e19930",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f129": {
+    "id": "f129",
+    "preview": "img/f129.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "FSR3 反应掩码 FSR REACTIVE MASK OUTPUT（保护无速度透明特效） · 1510×850 · RGBA16F",
+    "sources": [
+      {
+        "id": "r3013-e19998",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f130": {
+    "id": "f130",
+    "preview": "img/f130.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "FSR3 前景膨胀运动矢量 DilatedVelocity · 1510×850 · R16G16_FLOAT",
+    "sources": [
+      {
+        "id": "r2953-e20022",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "signed",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 80.0,
+      "limits": null
+    }
+  },
+  "f131": {
+    "id": "f131",
+    "preview": "img/f131.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "FSR3 前景膨胀最近深度 DilatedDepth · 1510×850 · R32_FLOAT",
+    "sources": [
+      {
+        "id": "r2958-e20022",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "depth",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f132": {
+    "id": "f132",
+    "preview": "img/f132.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "FSR3 当前帧对数亮度 Luma1 · 1510×850 · R16_FLOAT",
+    "sources": [
+      {
+        "id": "r2983-e20022",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f133": {
+    "id": "f133",
+    "preview": "img/f133.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "FSR3 逐像素历史累积帧数 Accumulation1 · 1510×850 · R8_UNORM",
+    "sources": [
+      {
+        "id": "r2973-e20097",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f134": {
+    "id": "f134",
+    "preview": "img/f134.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "FSR3 遮挡与着色突变控制图 · 1510×850 · RGBA8_UNORM",
+    "sources": [
+      {
+        "id": "r3254-e20097",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f135": {
+    "id": "f135",
+    "preview": "img/f135.webp",
+    "previewWidth": 1600,
+    "previewHeight": 900,
+    "caption": "FSR3 时序重建升采样输出 InternalUpscaled1 · 2560×1440 · RGBA16F",
+    "sources": [
+      {
+        "id": "r2993-e20135",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f136": {
+    "id": "f136",
+    "preview": "img/f136.webp",
+    "previewWidth": 1600,
+    "previewHeight": 900,
+    "caption": "FSR3 RCAS 对比自适应锐化输出 · 2560×1440 · RGBA16F",
+    "sources": [
+      {
+        "id": "r2993-e20135",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r2896-e20149",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f137": {
+    "id": "f137",
+    "preview": "img/f137.webp",
+    "previewWidth": 660,
+    "previewHeight": 660,
+    "caption": "升采样画质对比（前）：1510×850 原生渲染主角头部特写",
+    "sources": [
+      {
+        "id": "r3216-e19930",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        670,
+        325,
+        890,
+        545
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f138": {
+    "id": "f138",
+    "preview": "img/f138.webp",
+    "previewWidth": 746,
+    "previewHeight": 744,
+    "caption": "升采样画质对比（后）：FSR3 2560×1440 + RCAS 锐化主角头部特写",
+    "sources": [
+      {
+        "id": "r2896-e20149",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": [
+        1136,
+        551,
+        1509,
+        923
+      ],
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f139": {
+    "id": "f139",
+    "preview": "img/f139.webp",
+    "previewWidth": 1024,
+    "previewHeight": 32,
+    "caption": "实时烘焙 32³ 扁平调色 LUT（8 条气候曲线合成） · 1024×32 · RGBA8",
+    "sources": [
+      {
+        "id": "r1049-e20239",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f140": {
+    "id": "f140",
+    "preview": "img/f140.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "Bloom 预过滤（叠加前向特效辉光权重掩码） · 755×425 · R11G11B10_FLOAT",
+    "sources": [
+      {
+        "id": "r34247-e20257",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f141": {
+    "id": "f141",
+    "preview": "img/f141.webp",
+    "previewWidth": 754,
+    "previewHeight": 424,
+    "caption": "Bloom 降采样 1 级（水平+垂直分离滤波） · 377×212",
+    "sources": [
+      {
+        "id": "r34251-e20289",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f142": {
+    "id": "f142",
+    "preview": "img/f142.webp",
+    "previewWidth": 564,
+    "previewHeight": 318,
+    "caption": "Bloom 降采样 2 级 · 188×106",
+    "sources": [
+      {
+        "id": "r34259-e20319",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f143": {
+    "id": "f143",
+    "preview": "img/f143.webp",
+    "previewWidth": 564,
+    "previewHeight": 318,
+    "caption": "Bloom 降采样 3 级 · 94×53",
+    "sources": [
+      {
+        "id": "r34267-e20349",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f144": {
+    "id": "f144",
+    "preview": "img/f144.webp",
+    "previewWidth": 517,
+    "previewHeight": 286,
+    "caption": "Bloom 降采样 4 级 · 47×26",
+    "sources": [
+      {
+        "id": "r34275-e20379",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f145": {
+    "id": "f145",
+    "preview": "img/f145.webp",
+    "previewWidth": 529,
+    "previewHeight": 299,
+    "caption": "Bloom 降采样最底层 5 级 · 23×13",
+    "sources": [
+      {
+        "id": "r34283-e20409",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f146": {
+    "id": "f146",
+    "preview": "img/f146.webp",
+    "previewWidth": 564,
+    "previewHeight": 318,
+    "caption": "Bloom 逐级加权升采样中段 · 188×106",
+    "sources": [
+      {
+        "id": "r34263-e20450",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f147": {
+    "id": "f147",
+    "preview": "img/f147.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "Bloom 最终半分辨率泛光结果 · 755×425 · R11G11B10_FLOAT",
+    "sources": [
+      {
+        "id": "r34243-e20476",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f148": {
+    "id": "f148",
+    "preview": "img/f148.webp",
+    "previewWidth": 1600,
+    "previewHeight": 900,
+    "caption": "ACES/XYZ 色调映射 + Vignette 暗角 + 32³ LUT 调色完成 · 2560×1440",
+    "sources": [
+      {
+        "id": "r1041-e20168",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r1027-e20494",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f149": {
+    "id": "f149",
+    "preview": "img/f149.webp",
+    "previewWidth": 755,
+    "previewHeight": 425,
+    "caption": "色调映射后写回下一帧 SSSR 的半分辨率场景色 · 755×425",
+    "sources": [
+      {
+        "id": "r2854-e20507",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f150": {
+    "id": "f150",
+    "preview": "img/f150.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "径向太阳光束天空阈值种子（Linear01Depth > 0.99） · 1510×850",
+    "sources": [
+      {
+        "id": "r34291-e20531",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 2.0,
+      "limits": null
+    }
+  },
+  "f151": {
+    "id": "f151",
+    "preview": "img/f151.webp",
+    "previewWidth": 1510,
+    "previewHeight": 850,
+    "caption": "4 轮 6-Tap 径向模糊后的丁达尔太阳光束场 · 1510×850",
+    "sources": [
+      {
+        "id": "r34291-e20592",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "hdr",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 3.0,
+      "limits": null
+    }
+  },
+  "f152": {
+    "id": "f152",
+    "preview": "img/f152.webp",
+    "previewWidth": 1600,
+    "previewHeight": 900,
+    "caption": "径向太阳光束滤色混合回 2560×1440 主画面",
+    "sources": [
+      {
+        "id": "r1027-e20494",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r1041-e20607",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f153": {
+    "id": "f153",
+    "preview": "img/f153.webp",
+    "previewWidth": 1600,
+    "previewHeight": 900,
+    "caption": "11 组原生 1440p 3D 世界空间名牌与距离浮标（带场景深度遮挡）",
+    "sources": [
+      {
+        "id": "r1041-e20607",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r1041-e20796",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f154": {
+    "id": "f154",
+    "preview": "img/f154.webp",
+    "previewWidth": 1024,
+    "previewHeight": 512,
+    "caption": "下一帧遮挡裁剪 Hi-Z 金字塔 HIZFurthestTex · Mip 0（1024×512 · R32_FLOAT）",
+    "sources": [
+      {
+        "id": "r3278-e20947",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "depth",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f155": {
+    "id": "f155",
+    "preview": "img/f155.webp",
+    "previewWidth": 512,
+    "previewHeight": 256,
+    "caption": "HIZFurthestTex · Mip 2（256×128）",
+    "sources": [
+      {
+        "id": "r3278-e20947",
+        "mip": 2,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "depth",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f156": {
+    "id": "f156",
+    "preview": "img/f156.webp",
+    "previewWidth": 512,
+    "previewHeight": 256,
+    "caption": "HIZFurthestTex · Mip 4（64×32）",
+    "sources": [
+      {
+        "id": "r3278-e20947",
+        "mip": 4,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "depth",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f157": {
+    "id": "f157",
+    "preview": "img/f157.webp",
+    "previewWidth": 512,
+    "previewHeight": 256,
+    "caption": "HIZFurthestTex · Mip 6（16×8）",
+    "sources": [
+      {
+        "id": "r3278-e20947",
+        "mip": 6,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "depth",
+      "channel": 0,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f158": {
+    "id": "f158",
+    "preview": "img/f158.webp",
+    "previewWidth": 1600,
+    "previewHeight": 900,
+    "caption": "127 次原生 1440p HUD 界面绘制完成（线性 RGBA16F）",
+    "sources": [
+      {
+        "id": "r1100-e22429",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f159": {
+    "id": "f159",
+    "preview": "img/f159.webp",
+    "previewWidth": 1600,
+    "previewHeight": 900,
+    "caption": "最终 Linear→sRGB 转换与 Y 轴正向翻转",
+    "sources": [
+      {
+        "id": "r1119-e22449",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  },
+  "f160": {
+    "id": "f160",
+    "preview": "img/f160.webp",
+    "previewWidth": 1600,
+    "previewHeight": 900,
+    "caption": "最终呈现帧 SwapChain-BackBuffer（可切换 HUD 叠加前后对比）",
+    "sources": [
+      {
+        "id": "r1041-e20796",
+        "mip": 0,
+        "layer": 0
+      },
+      {
+        "id": "r1114-e22488",
+        "mip": 0,
+        "layer": 0
+      }
+    ],
+    "defaults": {
+      "mode": "linear",
+      "channel": null,
+      "z": null,
+      "crop": null,
+      "scale": 1.0,
+      "limits": null
+    }
+  }
+}
